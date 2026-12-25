@@ -1,3 +1,14 @@
+# build output
+build/
+
+# macOS and editor files
+.DS_Store
+.vscode/
+
+# pictures the program generates
+materials/**/out*.png
+
+# CMake files (in case of building outside build/)
 CMakeLists.txt.user
 CMakeCache.txt
 CMakeFiles
@@ -10,3 +21,4 @@ compile_commands.json
 CTestTestfile.cmake
 _deps
 CMakeUserPresets.json
+
