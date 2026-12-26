@@ -5,9 +5,6 @@ build/
 .DS_Store
 .vscode/
 
-# pictures the program generates
-materials/**/out*.png
-
 # CMake files (in case of building outside build/)
 CMakeLists.txt.user
 CMakeCache.txt
